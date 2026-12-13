@@ -1,6 +1,6 @@
 # Akan Web Security & Quality Auditor
 
-Auditor de segurança e qualidade de código via linha de comando (CLI), desenvolvido para validar projetos web antes do deploy em produção — sem executar código não confiável.
+Auditor de segurança e qualidade de código via linha de comando (CLI), desenvolvido para validar projetos web antes do deploy em produção, sem executar código não confiável.
 
 ## Tecnologias Suportadas
 
